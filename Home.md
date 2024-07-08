@@ -14,15 +14,15 @@ This repository contains the code of Cartesian Genetic Programming in Java, Iter
 
 This section shares some Jupyter notebooks used to clean and prepare the data for analysis and training (machine learning). The preparation and transformation is believe to reduce complexity of the data to allow models being learnt.
 
+The Titanic datasets demonstrates two methods of preparation for classification and neural-AI. Some interesting patterns are found:
+
 * [Preparing data for analysis](https://www.kaggle.com/code/patriciaryserwelch/data-preparation-for-ml-techniques)
-* [Preparing for regression](https://www.kaggle.com/code/patriciaryserwelch/data-preparation-for-ml-techniques?scriptVersionId=117952135&cellId=54)
+
+The reasonably sized datasets can support well predicting air quality and the impact on health. This is a demonstration of a potential use of decision trees and the data preparation. The model has yet to generalised to other cities. 
+
+* [Air quality : decision trees and bagging](https://www.kaggle.com/code/patriciaryserwelch/classifying-with-bagging-classifiers)
 
 
-## Find me:
 
-* [LinkedIn](https://www.linkedin.com/in/patricia-ryser-welch-phd-fhea-58629053/)
-* [Kaggle](https://www.kaggle.com/patriciaryserwelch)
-* [GitHub](https://github.com/patRyserWelch8)
-* [ResearchGate](https://www.researchgate.net/profile/Patricia-Ryser-Welch)
-* [Google Scholar](https://scholar.google.co.uk/scholar?hl=en&as_sdt=0%2C5&q=Patricia+Ryser-Welch&btnG=)
+
 
