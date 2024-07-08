@@ -5,7 +5,14 @@
 
 ##  Generative hyper-heuristics - Generative AI
 
+This repository contains the code of Cartesian Genetic Programming in Java, Iterative Cartesian Genetic Programming, and autoconstructive Cartesian Genetic Programming.  The code has been developed in Java using OOP techniques. 
+
 * [Cartesian Genetic Programming (PhD Project)](https://github.com/patRyserWelch8/CartesianGeneticProgramming)
+
+## Preparing data for analyis and training 
+
+* [Preparing data for analysis](https://www.kaggle.com/code/patriciaryserwelch/data-preparation-for-ml-techniques)
+* [Preparing for regression](https://www.kaggle.com/code/patriciaryserwelch/data-preparation-for-ml-techniques?scriptVersionId=117952135&cellId=54)
 
 
 ## Find me:
